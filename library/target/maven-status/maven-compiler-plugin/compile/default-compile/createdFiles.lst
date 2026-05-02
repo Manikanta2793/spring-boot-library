@@ -1,0 +1,8 @@
+com\restaurant\library\repository\BookRepository.class
+com\restaurant\library\controller\LibraryController.class
+com\restaurant\library\service\BookService.class
+com\restaurant\library\repository\AuthorRepository.class
+com\restaurant\library\LibraryApplication.class
+com\restaurant\library\entity\Author.class
+com\restaurant\library\entity\Book.class
+com\restaurant\library\service\AuthorService.class
